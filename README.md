@@ -21,7 +21,7 @@
 <p align="center">
   <a href="mailto:dasviolina51@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://linkedin.com/in/violina-das-91a11b229"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://violina-portfolio-bg19.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=renderer&logoColor=white" /></a>
+  <a href="https://violina-portfolio-1.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=renderer&logoColor=white" /></a>
 </p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/dasviolina001/dasviolina001/main/assets/divider.svg" width="100%" /></p>
@@ -77,7 +77,7 @@
 
 I'm open to full stack and mobile development opportunities, and to collaborating on web and applied AI projects.
 
-✉️ [dasviolina51@gmail.com](mailto:dasviolina51@gmail.com) · 🔗 [LinkedIn](https://linkedin.com/in/violina-das-91a11b229) · 🌐 [Portfolio](https://violina-portfolio-bg19.onrender.com)
+✉️ [dasviolina51@gmail.com](mailto:dasviolina51@gmail.com) · 🔗 [LinkedIn](https://linkedin.com/in/violina-das-91a11b229) · 🌐 [Portfolio](https://violina-portfolio-1.onrender.com)
 
 <p align="center"><i>Thanks for visiting! Let's build something meaningful together. ⭐</i></p>
 
