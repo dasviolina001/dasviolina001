@@ -1,12 +1,12 @@
 <!-- Animated wave header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:E100FF&height=200&section=header&text=Violina%20Das&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=22" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:FF4ECD&height=200&section=header&text=Violina%20Das&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=22" width="100%" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/dasviolina001">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Violina+Das;Full+Stack+Developer+%F0%9F%92%BB;React+%7C+React+Native+%7C+Laravel+%7C+Node.js;Building+E-Commerce+%26+School+Platforms+%F0%9F%9B%92;Exploring+AI%2FML+%26+NLP+%F0%9F%A4%96" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF4ECD&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Violina+Das;Full+Stack+Developer+%F0%9F%92%BB;React+%7C+React+Native+%7C+Laravel+%7C+Node.js;Building+E-Commerce+%26+School+Platforms+%F0%9F%9B%92;Exploring+AI%2FML+%26+NLP+%F0%9F%A4%96" alt="Typing animation" />
   </a>
 </p>
 
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dasviolina001&label=Profile+Views&color=a855f7&style=for-the-badge" />
+  <img src="https://komarev.com/ghpvc/?username=dasviolina001&label=Profile+Views&color=FF4ECD&style=for-the-badge" />
 </p>
 
 <p align="center">
@@ -46,8 +46,19 @@
 
 ## 💼 Experience
 
-| Role | Organization | Period |
-|------|--------------|--------|
+<div align="center">
+<table>
+  <tr><th>Role</th><th>Organization</th><th>Period</th></tr>
+  <tr><td>Full Stack Developer</td><td>Web Infotech, Guwahati</td><td>Apr 2026 – Present</td></tr>
+  <tr><td>Frontend Developer</td><td>Web Infotech, Guwahati</td><td>Feb 2026 – Mar 2026</td></tr>
+  <tr><td>Software Development Intern</td><td>Web Infotech, Guwahati</td><td>Nov 2025 – Feb 2026</td></tr>
+  <tr><td>Telecom Intern (PBX System Study)</td><td>APDCL</td><td>Dec 2024 – Jan 2025</td></tr>
+  <tr><td>Backend Intern (E-Governance)</td><td>AMTRON</td><td>Aug 2024</td></tr>
+  <tr><td>Intern (QR-based Inventory Automation)</td><td>IOCL</td><td>Dec 2023 – Jan 2024</td></tr>
+</table>
+</div>
+
+------|--------------|--------|
 | Full Stack Developer | Web Infotech, Guwahati | Apr 2026 – Present |
 | Frontend Developer | Web Infotech, Guwahati | Feb 2026 – Mar 2026 |
 | Software Development Intern | Web Infotech, Guwahati | Nov 2025 – Feb 2026 |
@@ -60,16 +71,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dasviolina001&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasviolina001&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dasviolina001&show_icons=true&theme=tokyonight&title_color=FF4ECD&icon_color=00C6FF&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dasviolina001&layout=compact&theme=tokyonight&title_color=FF4ECD&hide=jupyter%20notebook" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=dasviolina001&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=dasviolina001&theme=tokyonight&ring=FF4ECD&fire=FF4ECD&currStreakLabel=00C6FF" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dasviolina001&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dasviolina001&theme=tokyo-night&hide_border=true&area=true&color=FF4ECD&line=00C6FF&point=ffffff" width="100%" />
 </p>
 
 ---
@@ -84,5 +95,5 @@ I'm open to full stack and mobile development opportunities, and to collaboratin
 
 <!-- Animated wave footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:E100FF,100:7F00FF&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,100:00C6FF&height=120&section=footer" width="100%" />
 </p>
