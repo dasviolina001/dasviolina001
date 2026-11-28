@@ -1,12 +1,12 @@
-<!-- Animated wave header -->
+<!-- Animated header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:FF4ECD&height=200&section=header&text=Violina%20Das&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=58&descSize=22" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:FF4ECD&height=220&section=header&text=Violina%20Das&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Full%20Stack%20Developer&descAlignY=60&descSize=22" width="100%" />
 </p>
 
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/dasviolina001">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=FF4ECD&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Violina+Das;Full+Stack+Developer+%F0%9F%92%BB;React+%7C+React+Native+%7C+Laravel+%7C+Node.js;Building+E-Commerce+%26+School+Platforms+%F0%9F%9B%92;Exploring+AI%2FML+%26+NLP+%F0%9F%A4%96" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=700&color=FF4ECD&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Violina+Das;Full+Stack+Developer+%F0%9F%92%BB;I+work+on+Websites+%F0%9F%8C%90+%7C+Software+%F0%9F%96%A5%EF%B8%8F+%7C+Apps+%F0%9F%93%B1;React+%7C+React+Native+%7C+Laravel+%7C+Node.js;Exploring+AI%2FML+%26+NLP+%F0%9F%A4%96;Let's+build+something+meaningful+%E2%9C%A8" alt="Typing animation" />
   </a>
 </p>
 
@@ -24,17 +24,17 @@
   <a href="https://violina-portfolio-bg19.onrender.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=renderer&logoColor=white" /></a>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:FF4ECD&height=3&section=header" width="100%" />
 
 ## 👩‍💻 About Me
 
 - 💼 Full Stack Developer at **Web Infotech**, Guwahati (since April 2026)
 - 🎓 B.Tech in Computer Science & Engineering, **RIST (NEHU)**, 2021–2025
-- 🛒 Experienced in REST API integration, admin/user/seller panels, payment gateways, and database-driven apps
+- 🌐 Works on **websites, software, and mobile apps** with REST APIs, payment gateways, and database-driven features
 - 🤖 Interested in AI/ML and NLP, with projects in translation and computer vision
 - 💬 Ask me about: `React`, `React Native`, `Laravel`, `Node.js`, `REST APIs`, `PyTorch`
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4ECD,100:00C6FF&height=3&section=header" width="100%" />
 
 ## 🛠️ Tech Stack
 
@@ -42,7 +42,7 @@
   <img src="https://skillicons.dev/icons?i=react,js,html,css,bootstrap,laravel,nodejs,php,mysql,sqlite,python,c,pytorch,opencv,git,vscode&perline=8" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:FF4ECD&height=3&section=header" width="100%" />
 
 ## 💼 Experience
 
@@ -58,15 +58,7 @@
 </table>
 </div>
 
-------|--------------|--------|
-| Full Stack Developer | Web Infotech, Guwahati | Apr 2026 – Present |
-| Frontend Developer | Web Infotech, Guwahati | Feb 2026 – Mar 2026 |
-| Software Development Intern | Web Infotech, Guwahati | Nov 2025 – Feb 2026 |
-| Telecom Intern (PBX System Study) | APDCL | Dec 2024 – Jan 2025 |
-| Backend Intern (E-Governance) | AMTRON | Aug 2024 |
-| Intern (QR-based Inventory Automation) | IOCL | Dec 2023 – Jan 2024 |
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF4ECD,100:00C6FF&height=3&section=header" width="100%" />
 
 ## 📊 GitHub Stats
 
@@ -80,10 +72,20 @@
 </p>
 
 <p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=dasviolina001&theme=tokyonight&no-frame=true&row=1&margin-w=12" />
+</p>
+
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=dasviolina001&theme=tokyo-night&hide_border=true&area=true&color=FF4ECD&line=00C6FF&point=ffffff" width="100%" />
 </p>
 
----
+## 🐍 Contribution Snake
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/dasviolina001/dasviolina001/output/github-snake-dark.svg" alt="Contribution snake animation" width="100%" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00C6FF,100:FF4ECD&height=3&section=header" width="100%" />
 
 ## 📫 Let's Connect
 
@@ -93,7 +95,7 @@ I'm open to full stack and mobile development opportunities, and to collaboratin
 
 <p align="center"><i>Thanks for visiting! Let's build something meaningful together. ⭐</i></p>
 
-<!-- Animated wave footer -->
+<!-- Animated footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,100:00C6FF&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,100:00C6FF&height=120&section=footer&animation=twinkling" width="100%" />
 </p>
